@@ -1,0 +1,26 @@
+{
+  "monthly_cost": [
+    90000,
+    140000,
+    180000,
+    160000,
+    110000,
+    60000
+  ],
+  "monthly_value": [
+    80000,
+    160000,
+    220000,
+    200000,
+    140000,
+    80000
+  ],
+  "advance_percent": 10,
+  "advance_received_day": 14,
+  "retention_percent": 5,
+  "certification_days": 14,
+  "payment_days": 45,
+  "supplier_credit_days": 15,
+  "loan_rate_percent": 18,
+  "defects_period_months": 12
+}
