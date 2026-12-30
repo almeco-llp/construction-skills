@@ -1,0 +1,23 @@
+{
+  "name": "almeco-construction-skills",
+  "owner": {
+    "name": "ALMECO LLP",
+    "email": "info@almeco.kz"
+  },
+  "plugins": [
+    {
+      "name": "construction-skills",
+      "source": "./",
+      "description": "Two free skills for contractors: compare two revisions of a bill of quantities, and calculate how much of your own money a contract needs.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": [
+        "construction",
+        "boq",
+        "contract",
+        "cash-flow",
+        "agent-skill"
+      ]
+    }
+  ]
+}
