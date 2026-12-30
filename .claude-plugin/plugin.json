@@ -1,0 +1,9 @@
+{
+  "name": "construction-skills",
+  "version": "1.0.0",
+  "description": "Two free skills for contractors: compare two revisions of a bill of quantities, and calculate how much of your own money a contract needs.",
+  "author": {
+    "name": "ALMECO LLP"
+  },
+  "license": "MIT"
+}
