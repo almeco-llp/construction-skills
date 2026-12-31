@@ -50,6 +50,17 @@ The skills support a review. They do not replace an engineer, an accountant or a
 
 ## More
 
+Free, without a sign-up:
+
+- [Six construction calculators in the browser](https://almeco-llp.github.io/construction-calculators/): truck trips, rebar weight, concrete order, dew point, contractor discount, asphalt tonnage.
+
+Free files in our shop:
+
+- [Construction estimate in Excel](https://almeco.gumroad.com/l/free-construction-estimate-template-excel): from quantities to a bid price.
+- [Concrete, rebar and excavation calculator in Excel](https://almeco.gumroad.com/l/free-concrete-rebar-calculator-excel)
+- [Building inspection checklist, 119 checks](https://almeco.gumroad.com/l/free-building-inspection-checklist)
+- [Inspection and test plan with a filled example](https://almeco.gumroad.com/l/free-inspection-test-plan-itp-template-excel)
+
 ALMECO LLP is an engineering and construction company in Almaty, Kazakhstan. More agents and templates for contractors are in [our shop](https://almeco.gumroad.com). Found a wrong result? Open an issue and describe the file layout.
 
 Licence: MIT. Prepared with the help of AI.
